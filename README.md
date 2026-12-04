@@ -977,19 +977,19 @@ MedSignal is currently an academic research prototype and is not intended to rep
    https://hl7.org/fhir/
 
 ---
+<div align="center">
+## Guided By
+
+### Dr. Vipin V 
+**Department of Mathematics, SASHE , SASTRA University**
 
 ## Students
-
-<div align="center">
 
 ### VIKNESHRAJ D |  PRINCE C
 
 **M.Sc. Data Science | SASTRA University**
 
-## Guided By
 
-### Dr. Vipin V 
-**SASHE , SASTRA University**
 </div>
 
 ---
