@@ -2,6 +2,7 @@ from flask import Flask, request, jsonify, send_file, render_template
 from pathlib import Path
 import threading, uuid, os, secrets
 import engine
+from result_summary import final_result
 app=Flask(__name__)
 app.config['MAX_CONTENT_LENGTH']=101*1024**2
 TOKEN=secrets.token_urlsafe(32)
@@ -24,7 +25,7 @@ def analyze():
         p=engine.INBOX/(uuid.uuid4().hex+Path(f.filename).suffix.lower())
         with os.fdopen(os.open(p,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),'wb') as out: f.save(out)
         report=engine.predict_file(p.name,approved_demo=True); folder=engine.export_report(report)
-        return jsonify(report=report,id=folder.name)
+        return jsonify(report=report,id=folder.name,final_result=final_result(report))
     except Exception as e:
         print('Analysis failed:',type(e).__name__)
         return jsonify(error=str(e) if isinstance(e,ValueError) else 'Analysis failed. Check local model cache, FFmpeg and dependencies in Terminal.'),422
