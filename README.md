@@ -978,18 +978,18 @@ MedSignal is currently an academic research prototype and is not intended to rep
 
 ---
 
-## Author
+## Students
 
 <div align="center">
 
-### VIKNESHRAJ D
+### VIKNESHRAJ D |  PRINCE C
 
 **M.Sc. Data Science | SASTRA University**
 
-Artificial Intelligence · Deep Learning · Data Science · Medical AI
+## Guided By
 
-[![GitHub](https://img.shields.io/badge/GitHub-VIKNESHRAJD-181717?style=for-the-badge&logo=github)](https://github.com/VIKNESHRAJD)
-
+### Dr. Vipin V 
+**SASHE , SASTRA University**
 </div>
 
 ---
