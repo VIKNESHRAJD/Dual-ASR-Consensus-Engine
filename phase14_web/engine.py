@@ -446,14 +446,8 @@ def predict_file(filename,approved_demo=False):
 ENGINE=None
 
 
-def render_html(report):
-    r=report['review']; esc=lambda x:html.escape(str(x),quote=True)
-    body=['<h1>Dual-ASR research review</h1>','<p>UNVERIFIED — mandatory human clinical review. Not for clinical use.</p>',f"<h2>{esc(r['decision'])} | Rule risk {esc(r['risk_score'])}/100</h2>",f"<p>Confidence proxy: {esc(r['joint_proxy'])} (not probability of correctness)</p>"]
-    for m in MODELS:
-        body += [f'<h2>{esc(m)}</h2>',f"<h3>Original transcript</h3><p>{esc(r['raw_transcripts'][m])}</p>",f"<h3>Normalized transcript</h3><p>{esc(r['normalized_transcripts'][m])}</p>"]
-    for label,obj in [('Clinical entities (normalized offsets)',report['entities']),('Entity alignment',r['entity_alignment']),('Medication candidates — review only',r['medication_candidates']),('Risk alerts',report['risk']['alerts']),('Confidence diagnostics',report['confidence_features']),('Decision blockers',r['reasons']),('Unverified draft',r['draft']),('Limitations',report['limitations'])]:
-        body.append(f'<h2>{esc(label)}</h2><pre>{esc(json.dumps(obj,ensure_ascii=False,indent=2))}</pre>')
-    return '<!doctype html><html lang="en"><meta charset="utf-8"><title>Private ASR review</title><style>body{font:16px system-ui;max-width:900px;margin:40px auto;padding:20px}pre,p{white-space:pre-wrap;overflow-wrap:anywhere}h2{border-top:1px solid #ccc;padding-top:12px}</style>'+''.join(body)+'</html>'
+from report_ui import render_html
+
 def export_report(report):
     require(OUT.resolve()==OUT.absolute(),'Unsafe output directory')
     OUT.mkdir(parents=True,exist_ok=True,mode=0o700)
