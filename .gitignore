@@ -38,3 +38,13 @@ kaggle.json
 
 # Logs
 *.log
+
+# Phase 15 generated files
+*.joblib
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+.cache/
+.ipynb_checkpoints/
