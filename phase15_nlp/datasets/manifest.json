@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "seed": 15042,
+  "source": "Original authored template-generated synthetic non-patient text; not audio or prescribing instructions",
+  "counts": {
+    "train": {
+      "documents": 432,
+      "pairs": 432,
+      "groups": 48
+    },
+    "validation": {
+      "documents": 108,
+      "pairs": 108,
+      "groups": 12
+    },
+    "test": {
+      "documents": 144,
+      "pairs": 144,
+      "groups": 16
+    }
+  },
+  "sha256": {
+    "clinical_documents.jsonl": "39e8e15ec316577fb86a4fbd575430d2686206b346c0c41d51e853fe9866b27c",
+    "transcript_pairs.jsonl": "8f22b6feac31bc146bd2d06bd89ccf33893c5d52b5897b4dd58a9231255451d7"
+  },
+  "limitations": [
+    "Artificial two-medication sentences; combinations and amounts are not treatment recommendations",
+    "Held-out template and medication/symptom vocabulary pools, not independent clinical speakers",
+    "No clinical validation",
+    "Some duplicate wording possible within a split; pair groups must remain intact"
+  ]
+}

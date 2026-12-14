@@ -1,0 +1,8 @@
+# Colab supplies PyTorch. Use torch >= 2.6; do not blindly replace the CUDA build.
+transformers>=4.57,<5
+huggingface-hub>=0.34,<1
+numpy>=1.26,<3
+pandas>=2,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.7,<4
+joblib>=1.3,<2

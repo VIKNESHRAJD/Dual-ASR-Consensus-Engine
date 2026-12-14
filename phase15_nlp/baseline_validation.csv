@@ -1,0 +1,7 @@
+split,method,task,tp,fp,fn,precision,recall,f1,support,tn,accuracy,specificity,false_negative_rate,n
+validation,legacy_rules,NER_exact_span_micro,770,0,256,1.0,0.7504873294346979,0.8574610244988864,1026,,,,,
+validation,rules_plus_heuristic,assertion_joint_span_micro,68,0,40,1.0,0.6296296296296297,0.7727272727272727,108,,,,,
+validation,rules_plus_heuristic,relation_joint_span_micro,0,0,648,,0.0,0.0,648,,,,,
+validation,text_mismatch,pair_disagreement,84,12,0,0.875,1.0,0.9333333333333333,84,12.0,0.8888888888888888,0.5,0.0,108.0
+validation,legacy_entity_bag,pair_disagreement,60,6,24,0.9090909090909091,0.7142857142857143,0.8,84,18.0,0.7222222222222222,0.75,0.2857142857142857,108.0
+validation,legacy_priority_no_lookup,pair_disagreement,84,24,0,0.7777777777777778,1.0,0.875,84,0.0,0.7777777777777778,0.0,0.0,108.0

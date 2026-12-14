@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.joblib
+*.bin
+*.safetensors
+*.pt
+*.pth
+outputs/
+MedSignal_Phase15_Results*.zip
+datasets/historical_pilot.json
+datasets/historical_manifest.json
+.env

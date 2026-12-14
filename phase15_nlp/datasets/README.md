@@ -1,0 +1,7 @@
+# Phase 15 data fixtures
+
+- `clinical_documents.jsonl`: 684 original synthetic normalized English text records, with span-level entities, symptom assertions and medication-attribute relations.
+- `transcript_pairs.jsonl`: 684 labeled synthetic transcript pairs referencing document IDs. 48 train, 12 validation and 16 held-out synthetic test groups; 9 texts and 9 pairs per group. Group IDs, template families, exact texts across splits and drug/symptom lexical pools are disjoint. The manifest records SHA-256 checksums and the generator seed. The test labels are accessible for audit, so this is not a blinded clinical test.
+- `historical_pilot.json`: optional five-recording reference/transcript text fixture with 12 reference annotations from the user's existing Phase 5 results. One speaker. No audio files. This is historical development data, not independent clinical validation; do not publish it without authorization. `historical_manifest.json` records source hash and scope.
+
+All synthetic medication names, quantities and combinations are test fixtures only, not medical advice. The synthetic benchmark is deliberately structured and stresses previously unseen terminology. It does not establish actual speaker-level generalization, clinical safety, or audio transcription accuracy. No external clinical dataset is represented as collected or used. Dataset engineering with appropriate permissions is planned for Phase 16.

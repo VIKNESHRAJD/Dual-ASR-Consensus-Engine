@@ -1,0 +1,25 @@
+test_bio_roundtrip (test_phase15.Regression.test_bio_roundtrip) ... ok
+test_dataset_hash (test_phase15.Regression.test_dataset_hash) ... ok
+test_dataset_integrity (test_phase15.Regression.test_dataset_integrity) ... ok
+test_input_approval (test_phase15.Regression.test_input_approval) ... ok
+test_legacy_dosage_and_negation (test_phase15.Regression.test_legacy_dosage_and_negation) ... ok
+test_legacy_frequency_suppression (test_phase15.Regression.test_legacy_frequency_suppression) ... ok
+test_metric_math (test_phase15.Regression.test_metric_math) ... ok
+test_negation_scope (test_phase15.Regression.test_negation_scope) ... ok
+test_orphan_i (test_phase15.Regression.test_orphan_i) ... ok
+test_pair_gold (test_phase15.Regression.test_pair_gold) ... ok
+test_pair_symmetry (test_phase15.Regression.test_pair_symmetry) ... ok
+test_paraphrase_not_structured_disagreement (test_phase15.Regression.test_paraphrase_not_structured_disagreement) ... ok
+test_relation_metrics (test_phase15.Regression.test_relation_metrics) ... ok
+test_relation_swap (test_phase15.Regression.test_relation_swap) ... ok
+test_safe_pair_flags (test_phase15.Regression.test_safe_pair_flags) ... ok
+test_software_smoke_all_heads (test_phase15.Regression.test_software_smoke_all_heads) ... ok
+test_split_leakage (test_phase15.Regression.test_split_leakage) ... ok
+test_training_leakage_guard (test_phase15.Regression.test_training_leakage_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.427s
+
+OK
+
+Notebook orchestration: passed a separate offline end-to-end smoke run, using deliberately fake embeddings only. The exact copied legacy engine SHA-256 matched the uploaded engine; validation/test evaluation, optional historical pilot import, plotting, JSON/CSV generation, and ZIP export completed. Scratch mock results were discarded. Real BioClinicalBERT checkpoint loading/training was not executed in this environment. baseline_validation.csv contains only actual rule-based validation measurements.
